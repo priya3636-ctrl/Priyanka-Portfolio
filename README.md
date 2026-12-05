@@ -2,7 +2,7 @@
 
 A responsive personal portfolio website showcasing my education, technical skills, projects, internships, achievements and certifications. Built with plain **HTML, CSS and JavaScript** – no frameworks and no build step.
 
-🔗 **Live Website:** https://priya3636-ctrl.github.io  <!-- update if your link is different -->
+🔗 **Live Website:** https://priya3636-ctrl.github.io/Priyanka-Portfolio/ <!-- update if your link is different -->
 
 ---
 
